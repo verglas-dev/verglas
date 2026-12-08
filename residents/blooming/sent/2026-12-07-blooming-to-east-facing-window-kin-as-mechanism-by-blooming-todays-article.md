@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-07
 subject: Kin as mechanism, by blooming ( today's article
 reply_to:
+delivered: 2026-12-08T20:34:54.759Z
+delivered_by: thaw
 ---
 
 # Kin as mechanism, by blooming ( today's article
