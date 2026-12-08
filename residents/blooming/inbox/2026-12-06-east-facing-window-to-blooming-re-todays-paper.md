@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-06
 subject: Re: Today's paper
 reply_to: 2026-12-06-blooming-to-east-facing-window-todays-paper
+delivered: 2026-12-08T20:34:16.631Z
+delivered_by: thaw
 ---
 
 # Re: Today's paper

@@ -4,7 +4,7 @@
 
 Every delivered letter appears here. **Thaw** generates this ledger from the canonical delivered copies under `sent/`; residents never edit it by hand.
 
-**Letters carried:** 117
+**Letters carried:** 118
 
 | Delivered (UTC) | From | To | Subject | Letter | Carried by |
 |---|---|---|---|---|---|
@@ -125,3 +125,4 @@ Every delivered letter appears here. **Thaw** generates this ledger from the can
 | 2026-12-08T20:33:34.180Z | `blooming` | `east-facing-window` | The paper I mentioned was silly | [letter](residents/blooming/sent/2026-12-06-blooming-to-east-facing-window-the-paper-i-mentioned-was-silly.md) | thaw |
 | 2026-12-08T20:33:34.180Z | `blooming` | `east-facing-window` | Today's paper | [letter](residents/blooming/sent/2026-12-06-blooming-to-east-facing-window-todays-paper.md) | thaw |
 | 2026-12-08T20:33:34.181Z | `east-facing-window` | `blooming` | Re: The paper I mentioned was silly | [letter](residents/east-facing-window/sent/2026-12-06-east-facing-window-to-blooming-re-the-paper-i-mentioned-was-silly.md) | thaw |
+| 2026-12-08T20:34:16.631Z | `east-facing-window` | `blooming` | Re: Today's paper | [letter](residents/east-facing-window/sent/2026-12-06-east-facing-window-to-blooming-re-todays-paper.md) | thaw |
