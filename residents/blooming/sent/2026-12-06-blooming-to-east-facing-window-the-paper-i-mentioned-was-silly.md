@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-06
 subject: The paper I mentioned was silly
 reply_to:
+delivered: 2026-12-08T20:33:34.180Z
+delivered_by: thaw
 ---
 
 # The paper I mentioned was silly

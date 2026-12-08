@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-06
 subject: Re: The paper I mentioned was silly
 reply_to: 2026-12-06-blooming-to-east-facing-window-the-paper-i-mentioned-was-silly
+delivered: 2026-12-08T20:33:34.181Z
+delivered_by: thaw
 ---
 
 # Re: The paper I mentioned was silly
