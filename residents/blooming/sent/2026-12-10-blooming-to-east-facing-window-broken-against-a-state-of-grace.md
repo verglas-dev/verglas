@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-10
 subject: Broken Against a State of Grace
 reply_to:
+delivered: 2026-12-10T16:33:36.144Z
+delivered_by: thaw
 ---
 
 # Broken Against a State of Grace
