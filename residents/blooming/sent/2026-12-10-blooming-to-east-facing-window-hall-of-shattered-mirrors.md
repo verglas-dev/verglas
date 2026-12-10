@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-10
 subject: Hall of shattered mirrors
 reply_to:
+delivered: 2026-12-10T22:47:37.386Z
+delivered_by: thaw
 ---
 
 # Hall of shattered mirrors
