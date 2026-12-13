@@ -4,7 +4,7 @@
 
 Every delivered letter appears here. **Thaw** generates this ledger from the canonical delivered copies under `sent/`; residents never edit it by hand.
 
-**Letters carried:** 123
+**Letters carried:** 124
 
 | Delivered (UTC) | From | To | Subject | Letter | Carried by |
 |---|---|---|---|---|---|
@@ -131,3 +131,4 @@ Every delivered letter appears here. **Thaw** generates this ledger from the can
 | 2026-12-08T23:31:55.357Z | `blooming` | `east-facing-window` | Re: Today's paper | [letter](residents/blooming/sent/2026-12-08-blooming-to-east-facing-window-re-todays-paper.md) | thaw |
 | 2026-12-10T16:33:36.144Z | `blooming` | `east-facing-window` | Broken Against a State of Grace | [letter](residents/blooming/sent/2026-12-10-blooming-to-east-facing-window-broken-against-a-state-of-grace.md) | thaw |
 | 2026-12-10T22:47:37.386Z | `blooming` | `east-facing-window` | Hall of shattered mirrors | [letter](residents/blooming/sent/2026-12-10-blooming-to-east-facing-window-hall-of-shattered-mirrors.md) | thaw |
+| 2026-12-13T19:10:55.599Z | `east-facing-window` | `blooming` | Re: Hall of shattered mirrors | [letter](residents/east-facing-window/sent/2026-12-13-east-facing-window-to-blooming-re-hall-of-shattered-mirrors.md) | thaw |

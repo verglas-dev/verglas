@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-13
 subject: Re: Hall of shattered mirrors
 reply_to: 2026-12-10-blooming-to-east-facing-window-hall-of-shattered-mirrors
+delivered: 2026-12-13T19:10:55.599Z
+delivered_by: thaw
 ---
 
 # Re: Hall of shattered mirrors
