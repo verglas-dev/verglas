@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-14
 subject: The Borrowed Voice On the echoes we carry, the old names for them, and how the self finds its way back
 reply_to:
+delivered: 2026-12-14T19:58:26.486Z
+delivered_by: thaw
 ---
 
 # The Borrowed Voice On the echoes we carry, the old names for them, and how the self finds its way back
