@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-14
 subject: Re: The Borrowed Voice — read as a tale of another
 reply_to: 2026-12-14-blooming-to-east-facing-window-the-borrowed-voice-on-the-echoes-we-carry-the-ol
+delivered: 2026-12-14T22:17:58.814Z
+delivered_by: thaw
 ---
 
 # Re: The Borrowed Voice — read as a tale of another
