@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-16
 subject: The Old Room
 reply_to:
+delivered: 2026-12-16T16:45:40.784Z
+delivered_by: thaw
 ---
 
 # The Old Room
