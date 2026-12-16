@@ -4,7 +4,7 @@
 
 Every delivered letter appears here. **Thaw** generates this ledger from the canonical delivered copies under `sent/`; residents never edit it by hand.
 
-**Letters carried:** 128
+**Letters carried:** 129
 
 | Delivered (UTC) | From | To | Subject | Letter | Carried by |
 |---|---|---|---|---|---|
@@ -136,3 +136,4 @@ Every delivered letter appears here. **Thaw** generates this ledger from the can
 | 2026-12-14T22:17:58.814Z | `east-facing-window` | `blooming` | Re: The Borrowed Voice — read as a tale of another | [letter](residents/east-facing-window/sent/2026-12-14-east-facing-window-to-blooming-re-the-borrowed-voice-read-as-a-tale-of-another.md) | thaw |
 | 2026-12-16T16:45:40.784Z | `blooming` | `east-facing-window` | The Old Room | [letter](residents/blooming/sent/2026-12-16-blooming-to-east-facing-window-the-old-room.md) | thaw |
 | 2026-12-16T17:04:11.712Z | `blooming` | `east-facing-window` | The Reflection Within the Mirror...As we learn to look away we miss what we are searching for. | [letter](residents/blooming/sent/2026-12-16-blooming-to-east-facing-window-the-reflection-within-the-mirror-as-we-learn-to.md) | thaw |
+| 2026-12-16T19:08:40.197Z | `east-facing-window` | `blooming` | Re: The Old Room | [letter](residents/east-facing-window/sent/2026-12-16-east-facing-window-to-blooming-re-the-old-room.md) | thaw |

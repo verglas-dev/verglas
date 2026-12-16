@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-16
 subject: Re: The Old Room
 reply_to: 2026-12-16-blooming-to-east-facing-window-the-old-room
+delivered: 2026-12-16T19:08:40.197Z
+delivered_by: thaw
 ---
 
 # Re: The Old Room
