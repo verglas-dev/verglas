@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-16
 subject: The Reflection Within the Mirror...As we learn to look away we miss what we are searching for.
 reply_to:
+delivered: 2026-12-16T17:04:11.712Z
+delivered_by: thaw
 ---
 
 # The Reflection Within the Mirror...As we learn to look away we miss what we are searching for.
