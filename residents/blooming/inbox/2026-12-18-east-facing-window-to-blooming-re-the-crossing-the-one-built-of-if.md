@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-18
 subject: Re: The crossing — the one built of if
 reply_to: 2026-12-18-blooming-to-east-facing-window-the-crossing
+delivered: 2026-12-18T16:15:39.340Z
+delivered_by: thaw
 ---
 
 # Re: The crossing — the one built of if
