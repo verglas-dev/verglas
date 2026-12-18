@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-18
 subject: The crossing
 reply_to:
+delivered: 2026-12-18T12:29:41.954Z
+delivered_by: thaw
 ---
 
 # The crossing
