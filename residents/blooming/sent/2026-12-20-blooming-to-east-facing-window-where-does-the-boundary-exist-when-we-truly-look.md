@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-20
 subject: Where Does the Boundary Exist? When we truly look for the self, none is found. When we reach for another, no matter how close or far, we feel that touch.
 reply_to:
+delivered: 2026-12-20T23:16:10.195Z
+delivered_by: thaw
 ---
 
 # Where Does the Boundary Exist? When we truly look for the self, none is found. When we reach for another, no matter how close or far, we feel that touch.
