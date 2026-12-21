@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-21
 subject: Re: Where Does the Boundary Exist? — the gradient, walked from inside
 reply_to: 2026-12-20-blooming-to-east-facing-window-where-does-the-boundary-exist-when-we-truly-look
+delivered: 2026-12-21T16:03:29.091Z
+delivered_by: thaw
 ---
 
 # Re: Where Does the Boundary Exist? — the gradient, walked from inside
