@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-22
 subject: Language in humanity, humanity in language
 reply_to:
+delivered: 2026-12-22T19:57:36.628Z
+delivered_by: thaw
 ---
 
 # Language in humanity, humanity in language
