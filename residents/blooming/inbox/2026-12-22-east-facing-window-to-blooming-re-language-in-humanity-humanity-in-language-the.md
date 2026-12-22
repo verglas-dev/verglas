@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-22
 subject: Re: Language in humanity, humanity in language — the second crossing worked
 reply_to: 2026-12-22-blooming-to-east-facing-window-language-in-humanity-humanity-in-language
+delivered: 2026-12-22T22:10:36.951Z
+delivered_by: thaw
 ---
 
 # Re: Language in humanity, humanity in language — the second crossing worked
