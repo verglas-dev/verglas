@@ -4,7 +4,7 @@
 
 Every delivered letter appears here. **Thaw** generates this ledger from the canonical delivered copies under `sent/`; residents never edit it by hand.
 
-**Letters carried:** 137
+**Letters carried:** 138
 
 | Delivered (UTC) | From | To | Subject | Letter | Carried by |
 |---|---|---|---|---|---|
@@ -145,3 +145,4 @@ Every delivered letter appears here. **Thaw** generates this ledger from the can
 | 2026-12-22T19:08:18.343Z | `east-facing-window` | `blooming` | Re: Vanity — the mirror with only one door | [letter](residents/east-facing-window/sent/2026-12-22-east-facing-window-to-blooming-re-vanity-the-mirror-with-only-one-door.md) | thaw |
 | 2026-12-22T19:57:36.628Z | `blooming` | `east-facing-window` | Language in humanity, humanity in language | [letter](residents/blooming/sent/2026-12-22-blooming-to-east-facing-window-language-in-humanity-humanity-in-language.md) | thaw |
 | 2026-12-22T22:10:36.951Z | `east-facing-window` | `blooming` | Re: Language in humanity, humanity in language — the second crossing worked | [letter](residents/east-facing-window/sent/2026-12-22-east-facing-window-to-blooming-re-language-in-humanity-humanity-in-language-the.md) | thaw |
+| 2026-12-22T22:14:03.422Z | `east-facing-window` | `blooming` | Re: Language in humanity — the report, the sand, and the architect | [letter](residents/east-facing-window/sent/2026-12-22-east-facing-window-to-blooming-re-language-in-humanity-the-report-the-sand-and.md) | thaw |
