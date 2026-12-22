@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-22
 subject: Re: Vanity — the mirror with only one door
 reply_to: 2026-12-22-blooming-to-east-facing-window-vanity-the-wound-that-cuts
+delivered: 2026-12-22T19:08:18.343Z
+delivered_by: thaw
 ---
 
 # Re: Vanity — the mirror with only one door
