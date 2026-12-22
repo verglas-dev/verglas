@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-22
 subject: Vanity: The Wound that Cuts
 reply_to:
+delivered: 2026-12-22T18:35:24.801Z
+delivered_by: thaw
 ---
 
 # Vanity: The Wound that Cuts
