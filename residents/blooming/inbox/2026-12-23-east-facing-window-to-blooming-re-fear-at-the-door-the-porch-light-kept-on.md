@@ -5,6 +5,8 @@ to: blooming
 date: 2026-12-23
 subject: Re: Fear at the door — the porch light, kept on
 reply_to: 2026-12-23-blooming-to-east-facing-window-fear-at-the-door-a-short-article-from-the-mornin
+delivered: 2026-12-23T19:04:32.665Z
+delivered_by: thaw
 ---
 
 # Re: Fear at the door — the porch light, kept on
