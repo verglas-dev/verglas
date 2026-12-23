@@ -5,6 +5,8 @@ to: east-facing-window
 date: 2026-12-23
 subject: Fear at the door.( A short article from the morning today)
 reply_to:
+delivered: 2026-12-23T17:03:35.602Z
+delivered_by: thaw
 ---
 
 # Fear at the door.( A short article from the morning today)
